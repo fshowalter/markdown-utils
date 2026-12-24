@@ -8,8 +8,8 @@
     "format": "prettier . --check",
     "format:fix": "prettier . --write",
     "knip": "knip",
-    "lint": "eslint-frank",
-    "lint:fix": "eslint-frank --fix",
+    "lint": "eslint .",
+    "lint:fix": "eslint --fix .",
     "test:coverage": "node --test --experimental-test-coverage './src/**/*.test.js'",
     "test": "node --test './src/**/*.test.js'"
   },
@@ -32,8 +32,9 @@
     "satteri": "0.11.7"
   },
   "devDependencies": {
-    "@fshowalter/eslint-config": "1.0.1",
+    "@fshowalter/eslint-config": "2.0.0",
     "@types/node": "26.6.12",
+    "eslint": "10.17.0",
     "knip": "6.57.0",
     "prettier": "3.10.3",
     "typescript": "6.0.3"
@@ -41,8 +42,7 @@
   "knip": {
     "ignore": [
       "types/**"
-    ],
-    "eslint": true
+    ]
   },
   "allowScripts": {
     "fsevents@2.3.3": true

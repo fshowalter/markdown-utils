@@ -32,7 +32,7 @@
     "satteri": "0.11.7"
   },
   "devDependencies": {
-    "@fshowalter/eslint-config": "1.0.1",
+    "@fshowalter/eslint-config": "2.0.0",
     "@types/node": "26.6.12",
     "knip": "6.57.0",
     "prettier": "3.10.3",

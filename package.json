@@ -1,15 +1,15 @@
 {
-  "name": "markdown-utils",
+  "name": "@fshowalter/markdown-utils",
+  "version": "0.0.0-development",
   "type": "module",
-  "version": "1.0.1",
   "scripts": {
     "build:types": "tsc -p tsconfig.build.json",
     "check": "tsc",
     "format": "prettier . --check",
     "format:fix": "prettier . --write",
     "knip": "knip",
-    "lint": "eslint  .",
-    "lint:fix": "eslint --fix .",
+    "lint": "eslint-frank",
+    "lint:fix": "eslint-frank --fix",
     "test:coverage": "node --test --experimental-test-coverage './src/**/*.test.js'",
     "test": "node --test './src/**/*.test.js'"
   },
@@ -32,22 +32,27 @@
     "satteri": "0.11.7"
   },
   "devDependencies": {
-    "@eslint/js": "10.0.1",
+    "@fshowalter/eslint-config": "1.0.0",
     "@types/node": "26.6.12",
-    "eslint": "10.17.0",
-    "eslint-plugin-perfectionist": "5.14.0",
-    "eslint-plugin-unicorn": "81.0.2",
     "knip": "6.57.0",
     "prettier": "3.10.3",
-    "typescript": "6.0.3",
-    "typescript-eslint": "8.76.0"
+    "typescript": "6.0.3"
   },
   "knip": {
     "ignore": [
       "types/**"
-    ]
+    ],
+    "eslint": true
   },
   "allowScripts": {
     "fsevents@2.3.3": true
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fshowalter/markdown-utils.git"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
   }
 }

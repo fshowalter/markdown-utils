@@ -1,6 +1,12 @@
-# markdown-utils
+# @fshowalter/markdown-utils
 
 Utilities for markdown conversion, built on [Sätteri](https://www.npmjs.com/package/satteri).
+
+## Install
+
+```
+npm install @fshowalter/markdown-utils
+```
 
 ## Development Notes
 

@@ -10,5 +10,12 @@
     "schedule": ["at any time"]
   },
   "postUpdateOptions": ["npmDedupe"],
-  "automerge": true
+  "automerge": true,
+  "packageRules": [
+    {
+      "matchPackageNames": ["@fshowalter/**"],
+      "minimumReleaseAge": null,
+      "automerge": true
+    }
+  ]
 }
